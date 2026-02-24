@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>超神制作人 - Web原型</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-info">
+            <h1>🎮 超神制作人</h1>
+            <p>当前资金: <span id="money-display" class="money">1,000,000</span> 元</p>
+            <p>当前日期: 第 <span id="month-display">1</span> 个月</p>
+        </div>
+        <button id="next-month-btn" class="btn primary-btn">进入下个月</button>
+    </header>
+
+    <main class="game-container">
+        <section class="panel hr-panel">
+            <div class="panel-header">
+                <h2>👥 团队管理</h2>
+                <button id="hire-btn" class="btn">招募新人</button>
+            </div>
+            <div id="employee-list" class="employee-list">
+                </div>
+        </section>
+
+        <section class="panel project-panel">
+            <div class="panel-header">
+                <h2>🚀 项目控制台</h2>
+                <button id="new-project-btn" class="btn">立项新游戏</button>
+            </div>
+            <div id="project-list" class="project-list">
+                </div>
+        </section>
+    </main>
+
+    <div id="fire-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>⚠️ 解雇确认</h3>
+            <p id="fire-desc"></p>
+            <div class="modal-actions">
+                <button id="confirm-fire-btn" class="btn danger-btn">确认开除</button>
+                <button id="cancel-fire-btn" class="btn">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="event-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3 id="event-title">🚨 突发事件</h3>
+            <p id="event-desc"></p>
+            <div id="event-options" class="modal-actions flex-col">
+                </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
